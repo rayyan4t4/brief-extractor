@@ -1,0 +1,67 @@
+[
+  {
+    "field": "deadline",
+    "quote": "Due date: Tue 1 Dec 2026, 11:59 PM PKT.",
+    "value": "Tue 1 Dec 2026, 11:59 PM PKT"
+  },
+  {
+    "field": "deliverables",
+    "quote": "Build a complete cloud application of your own choice using AWS.",
+    "value": "Complete cloud application of own choice using AWS"
+  },
+  {
+    "field": "deliverables",
+    "quote": "Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.",
+    "value": "Project report in the prescribed format"
+  },
+  {
+    "field": "deliverables",
+    "quote": "Submit the complete source code with a README file.",
+    "value": "Complete source code with a README file"
+  },
+  {
+    "field": "deliverables",
+    "quote": "Give a live demo in which both group members explain the full system.",
+    "value": "Live demo in which both group members explain the full system"
+  },
+  {
+    "field": "format_requirements",
+    "quote": "Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.",
+    "value": "Report must include cover page, architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots"
+  },
+  {
+    "field": "marks",
+    "quote": "The project carries 25 marks in total.",
+    "value": "25 marks in total"
+  },
+  {
+    "field": "marks",
+    "quote": "Marks are split as follows: application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks.",
+    "value": "Application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks"
+  },
+  {
+    "field": "group_rules",
+    "quote": "Work in a group of maximum 2 students per group.",
+    "value": "Maximum 2 students per group"
+  },
+  {
+    "field": "constraints",
+    "quote": "Your application must use at least 3 AWS services.",
+    "value": "At least 3 AWS services"
+  },
+  {
+    "field": "constraints",
+    "value": "At least 2 services from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch",
+    "quote": "At least 2 of those services must be from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch."
+  },
+  {
+    "field": "constraints",
+    "quote": "Use AWS Free Tier only; cost control is mandatory and any charge is your own responsibility.",
+    "value": "AWS Free Tier only; cost control is mandatory"
+  },
+  {
+    "field": "constraints",
+    "quote": "Late submissions are not accepted.",
+    "value": "Late submissions are not accepted"
+  }
+]

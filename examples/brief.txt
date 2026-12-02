@@ -1,0 +1,18 @@
+Cloud Computing Lab (CS417L) — Semester Project Brief
+Instructor: Mr Muhammad Yousaf
+Section: AI
+
+Build a complete cloud application of your own choice using AWS.
+Your application must use at least 3 AWS services.
+At least 2 of those services must be from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch.
+Use AWS Free Tier only; cost control is mandatory and any charge is your own responsibility.
+Work in a group of maximum 2 students per group.
+Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.
+Submit the complete source code with a README file.
+Give a live demo in which both group members explain the full system.
+The project carries 25 marks in total.
+Marks are split as follows: application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks.
+Your deployment must include working storage, a database, networking, CloudWatch monitoring, and security controls.
+Due date: Tue 1 Dec 2026, 11:59 PM PKT.
+Late submissions are not accepted.
+If your topic is already taken by another group, choose a different topic.

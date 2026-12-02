@@ -1,0 +1,97 @@
+=== SMOKE TEST 1: verify_quotes.py on examples (expect all VERIFIED, exit 0) ===
+VERIFIED: [deadline] Tue 1 Dec 2026, 11:59 PM PKT -- quote: 'Due date: Tue 1 Dec 2026, 11:59 PM PKT.'
+VERIFIED: [deliverables] Complete cloud application of own choice using AWS -- quote: 'Build a complete cloud application of your own choice using AWS.'
+VERIFIED: [deliverables] Project report in the prescribed format -- quote: 'Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.'
+VERIFIED: [deliverables] Complete source code with a README file -- quote: 'Submit the complete source code with a README file.'
+VERIFIED: [deliverables] Live demo in which both group members explain the full system -- quote: 'Give a live demo in which both group members explain the full system.'
+VERIFIED: [format_requirements] Report must include cover page, architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots -- quote: 'Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.'
+VERIFIED: [marks] 25 marks in total -- quote: 'The project carries 25 marks in total.'
+VERIFIED: [marks] Application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks -- quote: 'Marks are split as follows: application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks.'
+VERIFIED: [group_rules] Maximum 2 students per group -- quote: 'Work in a group of maximum 2 students per group.'
+VERIFIED: [constraints] At least 3 AWS services -- quote: 'Your application must use at least 3 AWS services.'
+VERIFIED: [constraints] At least 2 services from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch -- quote: 'At least 2 of those services must be from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch.'
+VERIFIED: [constraints] AWS Free Tier only; cost control is mandatory -- quote: 'Use AWS Free Tier only; cost control is mandatory and any charge is your own responsibility.'
+VERIFIED: [constraints] Late submissions are not accepted -- quote: 'Late submissions are not accepted.'
+Summary: 13/13 verified, 0 failed
+Wrote /tmp/verified1.json with 13 verified items and 0 flags
+
+
+EXIT CODE: 0
+PASS
+
+=== SMOKE TEST 2: tampered quote (expect that item FAILED, exit 1) ===
+FAILED: [deadline] Tue 1 Dec 2026, 11:59 PM PKT -- quote: 'Due date: Wed 2 Dec 2026, 11:59 PM PKT.'
+VERIFIED: [deliverables] Complete cloud application of own choice using AWS -- quote: 'Build a complete cloud application of your own choice using AWS.'
+VERIFIED: [deliverables] Project report in the prescribed format -- quote: 'Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.'
+VERIFIED: [deliverables] Complete source code with a README file -- quote: 'Submit the complete source code with a README file.'
+VERIFIED: [deliverables] Live demo in which both group members explain the full system -- quote: 'Give a live demo in which both group members explain the full system.'
+VERIFIED: [format_requirements] Report must include cover page, architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots -- quote: 'Submit a project report in the prescribed format, with a cover page, an architecture diagram, configuration and deployment steps, database design, networking and security, testing, monitoring, and screenshots.'
+VERIFIED: [marks] 25 marks in total -- quote: 'The project carries 25 marks in total.'
+VERIFIED: [marks] Application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks -- quote: 'Marks are split as follows: application implementation 8 marks, AWS tools and demo 8 marks, core AWS services 9 marks.'
+VERIFIED: [group_rules] Maximum 2 students per group -- quote: 'Work in a group of maximum 2 students per group.'
+VERIFIED: [constraints] At least 3 AWS services -- quote: 'Your application must use at least 3 AWS services.'
+VERIFIED: [constraints] At least 2 services from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch -- quote: 'At least 2 of those services must be from the taught list: EC2, S3, EBS/EFS, RDS, VPC, ELB, Auto Scaling, CloudWatch.'
+VERIFIED: [constraints] AWS Free Tier only; cost control is mandatory -- quote: 'Use AWS Free Tier only; cost control is mandatory and any charge is your own responsibility.'
+VERIFIED: [constraints] Late submissions are not accepted -- quote: 'Late submissions are not accepted.'
+Summary: 12/13 verified, 1 failed
+Wrote /tmp/verified2.json with 12 verified items and 1 flags
+
+
+EXIT CODE: 1
+PASS
+
+=== SMOKE TEST 3: backwards_plan.py deadline 2026-12-01 23:59 from today 2026-11-29 (expect dated milestones in order) ===
+# Backwards Plan
+
+Deadline: 2026-12-01 23:59
+Start: 2026-11-29 09:00
+Deliverables: 4
+Time remaining: 2.62 days
+
+## Milestones
+
+- **2026-11-29 09:00** — Start today: list the 4 deliverable(s), set up the workspace, and confirm the open questions.
+- **2026-11-29 18:26** — Setup and research: gather materials, tools, and references needed for every deliverable.
+- **2026-11-30 07:02** — First half complete: finish roughly half the deliverables in draft form.
+- **2026-11-30 22:47** — Complete draft: every deliverable exists in full draft form, ready to check.
+- **2026-11-30 23:59** — Final check: verify format requirements, marks criteria, and file names against the brief.
+- **2026-12-01 21:59** — Submit buffer: submit or be ready to submit now, two hours before the deadline.
+- **2026-12-01 23:59** — Deadline: final submission time.
+
+## Deliverables (verified)
+
+- Complete cloud application of own choice using AWS
+- Project report in the prescribed format
+- Complete source code with a README file
+- Live demo in which both group members explain the full system
+
+Wrote /tmp/plan.md
+
+
+EXIT CODE: 0
+--- plan.md ---
+# Backwards Plan
+
+Deadline: 2026-12-01 23:59
+Start: 2026-11-29 09:00
+Deliverables: 4
+Time remaining: 2.62 days
+
+## Milestones
+
+- **2026-11-29 09:00** — Start today: list the 4 deliverable(s), set up the workspace, and confirm the open questions.
+- **2026-11-29 18:26** — Setup and research: gather materials, tools, and references needed for every deliverable.
+- **2026-11-30 07:02** — First half complete: finish roughly half the deliverables in draft form.
+- **2026-11-30 22:47** — Complete draft: every deliverable exists in full draft form, ready to check.
+- **2026-11-30 23:59** — Final check: verify format requirements, marks criteria, and file names against the brief.
+- **2026-12-01 21:59** — Submit buffer: submit or be ready to submit now, two hours before the deadline.
+- **2026-12-01 23:59** — Deadline: final submission time.
+
+## Deliverables (verified)
+
+- Complete cloud application of own choice using AWS
+- Project report in the prescribed format
+- Complete source code with a README file
+- Live demo in which both group members explain the full system
+
+PASS

@@ -1,0 +1,5 @@
+name: brief_extractor
+title: Brief Extractor
+description: Extract deadlines, deliverables, format requirements and marks from a dense brief into a verified control sheet, with every item grounded in a verbatim quote checked by script, plus a backwards plan from the deadline.
+category: Work and knowledge
+include_in_prompt: false
